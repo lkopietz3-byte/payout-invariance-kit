@@ -1,6 +1,6 @@
 # payout-invariance-kit
 
-**[Try it in your browser →](https://lkopietz3-byte.github.io/honesty-kits/#payout-invariance-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
+**[Try it in your browser →](https://honestykits.com/#payout-invariance-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
 
 Two small, zero-dependency, framework-agnostic TypeScript checks for a
 ranking, recommendation, or comparison engine that also gets paid differently
